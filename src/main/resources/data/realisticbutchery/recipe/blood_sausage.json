@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "realisticbutchery:raw_ground_pork",
+    "realisticbutchery:pig_blood",
+    "realisticbutchery:pig_intestines"
+  ],
+  "result": {
+    "id": "realisticbutchery:blood_sausage",
+    "count": 2
+  }
+}

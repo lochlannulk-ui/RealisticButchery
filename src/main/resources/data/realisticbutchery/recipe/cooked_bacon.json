@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "realisticbutchery:raw_pork_belly",
+  "result": {
+    "id": "realisticbutchery:cooked_bacon"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

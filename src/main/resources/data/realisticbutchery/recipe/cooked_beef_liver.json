@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": "realisticbutchery:raw_beef_liver",
+  "result": {
+    "id": "realisticbutchery:cooked_beef_liver"
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

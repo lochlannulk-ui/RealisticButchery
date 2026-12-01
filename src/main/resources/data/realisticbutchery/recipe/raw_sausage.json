@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "realisticbutchery:raw_ground_beef",
+    "realisticbutchery:cow_intestines",
+    "realisticbutchery:cow_fat"
+  ],
+  "result": {
+    "id": "realisticbutchery:raw_sausage",
+    "count": 2
+  }
+}
